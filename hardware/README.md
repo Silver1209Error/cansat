@@ -14,3 +14,19 @@ transferring the circuit to the final assembly.
 
 The assembly view shows the finished body layout, including the controller,
 motor driver, motors, receiver wiring, battery leads, and mechanical mounting.
+
+## KiCad schematics
+
+### Body schematic
+
+![Body KiCad schematic](images/kicad-body-schematic.png)
+
+The body schematic includes the ESP8266 controller, BME680, MPU6050, and STX882
+433 MHz transmitter connections.
+
+### Ground-station schematic
+
+![Ground-station KiCad schematic](images/kicad-ground-station-schematic.png)
+
+The ground-station schematic includes the Arduino Nano and SRX882 433 MHz
+receiver connections.
