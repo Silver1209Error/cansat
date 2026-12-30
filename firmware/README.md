@@ -1,5 +1,7 @@
 # ESP8266 payload firmware
 
+This directory also contains `cansatp1mod/`, the Arduino Nano RC main-body motor controller.
+
 
 
 ## Intended configuration
