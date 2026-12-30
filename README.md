@@ -44,23 +44,24 @@ CanSat payload                                      Ground station
 
 ```text
 cansat/
-├── dashboard/       # Web Serial telemetry dashboard
+├── dashboard/       # Browser-based Web Serial telemetry dashboard
 ├── docs/            # Protocol and project documentation
-├── firmware/        # ESP8266 payload firmware
+├── firmware/        # Uploaded body/motor controller source
 ├── ground-station/  # Arduino Nano receiver / USB serial bridge
-└── hardware/        # KiCad schematic, PCB, and exported drawings
+└── hardware/        # KiCad screenshots and assembly photographs
 ```
-
-The starter READMEs describe what belongs in each directory. Add the prepared source code and KiCad files there when ready.
 
 ## Current status
 
 - [x] CanSat mission and sensor set documented
-- [x] KiCad schematic prepared (not yet added to this repository)
-- [x] Firmware and ground-station code prepared (not yet added to this repository)
-- [ ] Add firmware, ground-station, dashboard, and KiCad project files
-- [ ] Verify radio packet length against the selected RadioHead version and actual struct
-- [ ] Document wiring, pin assignments, calibration, and flight test procedure
+- [x] Ground-station receiver and USB serial bridge source added
+- [x] Body/motor controller source added
+- [x] Dashboard source added
+- [x] Hardware schematics and assembly photographs added
+- [ ] Replace or supplement the motor-controller source with sensor/telemetry payload firmware
+- [ ] Verify radio packet length and payload struct against the actual transmitter
+- [ ] Add editable KiCad project files
+- [ ] Document wiring, pin assignments, calibration, and flight-test procedure
 
 ## Safety and compliance
 
@@ -68,4 +69,4 @@ Check local radio-frequency rules before transmitting, including permitted band,
 
 ## License
 
-No license has been selected yet. Until one is added, normal copyright restrictions apply; do not assume the code or hardware files are open for reuse.
+This project is licensed under the [MIT License](LICENSE).

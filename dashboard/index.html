@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CanSat Live Telemetry</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <div>
+          <p class="eyebrow">CAN-SIZED FLIGHT SYSTEM</p>
+          <h1>CanSat Ground Station</h1>
+        </div>
+        <div class="controls">
+          <span id="status" class="status disconnected">Disconnected</span>
+          <button id="connect" type="button">Connect serial</button>
+          <button id="disconnect" type="button" disabled>Disconnect</button>
+        </div>
+      </header>
+
+      <section class="cards" id="cards">
+        <article><span>Packet</span><strong id="packet">--</strong></article>
+        <article><span>Temperature</span><strong id="temp">--</strong><small>°C</small></article>
+        <article><span>Humidity</span><strong id="humidity">--</strong><small>%RH</small></article>
+        <article><span>Pressure</span><strong id="pressure">--</strong><small>hPa</small></article>
+        <article><span>Altitude</span><strong id="altitude">--</strong><small>m</small></article>
+        <article><span>Gas resistance</span><strong id="gas">--</strong><small>kΩ</small></article>
+      </section>
+
+      <section class="motion">
+        <article>
+          <h2>Acceleration</h2>
+          <canvas id="accelChart" height="220"></canvas>
+        </article>
+        <article>
+          <h2>Angular velocity</h2>
+          <canvas id="gyroChart" height="220"></canvas>
+        </article>
+      </section>
+
+      <section class="motion-values">
+        <article><h3>Accelerometer</h3><div class="axis"><span>X</span><strong id="accelX">--</strong></div><div class="axis"><span>Y</span><strong id="accelY">--</strong></div><div class="axis"><span>Z</span><strong id="accelZ">--</strong></div></article>
+        <article><h3>Gyroscope</h3><div class="axis"><span>X</span><strong id="gyroX">--</strong></div><div class="axis"><span>Y</span><strong id="gyroY">--</strong></div><div class="axis"><span>Z</span><strong id="gyroZ">--</strong></div></article>
+      </section>
+
+      <section class="terminal">
+        <div class="terminal-header">
+          <h2>Raw serial output</h2>
+          <button id="clear" type="button">Clear</button>
+        </div>
+        <pre id="output" aria-live="polite"></pre>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

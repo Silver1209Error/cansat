@@ -1,8 +1,24 @@
 # Telemetry dashboard
 
-## Live dashboard
+Open `index.html` in a Chromium-based browser and use **Connect serial** to
+connect to the Arduino Nano serial device. The page uses the browser Web Serial
+API and requires HTTPS or `localhost`.
 
-**URL:** https://cansat-real-time-mon-5cvv.bolt.host
+The dashboard parses the pipe-delimited labeled frames emitted by
+`ground-station/cansatGSp1/cansatGSp1.ino` at 115200 baud.
+
+## Run locally
+
+```bash
+cd dashboard
+python3 -m http.server 8000
+```
+
+Then open `http://localhost:8000`.
+
+No build step or third-party package is required.
+
+## Live dashboard
 
 ## Live overview
 
